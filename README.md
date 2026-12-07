@@ -41,7 +41,7 @@ Read the assigned manual pages before notes, hooks, or questions. Do not quiz yo
 
 Collaborators can ask the Project to:
 
-- Adjust the schedule for their own exam date. Example: a dated copy of [SCHEDULE.md](SCHEDULE.md) in a `schedules/` folder, named for the person. No real name is required.
+- Adjust the schedule for their own exam date. Example: a dated copy of [SCHEDULE.md](SCHEDULE.md) in a `schedules/` folder, named for the person. No real name is required. That file is a shareable schedule. Personal notes stay in `private/`.
 - Log misses by topic only.
 - Improve the method docs.
 
