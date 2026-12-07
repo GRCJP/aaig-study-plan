@@ -26,11 +26,11 @@ Use one [session](SESSION-TEMPLATE.md) each of these nights. Read those pages fi
 
 ## Review phase (Dec 18–Jan 6)
 
-No new reading. Each day is mixed practice across all three domains.
+No new reading. Each day is mixed practice across all three practice areas.
 
 - Start with topics from your [misses log](MISSES-LOG.md).
 - Work the manual's glossary.
-- Mix questions from Domain 1, Domain 2, and Domain 3.
+- Mix questions across AI Enterprise Governance, Data and AI Architecture Principles, and AI Enterprise Integration and Performance Monitoring.
 - **Dec 25 is off.**
 - The last day before the exam is light: a short mixed set, then stop.
 

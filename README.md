@@ -12,20 +12,13 @@ Any practice questions you write, or that a tutor writes for you, are unofficial
 
 ## Exam basics
 
-Confirm current exam length, delivery options, and other logistics on [isaca.org](https://www.isaca.org). Details can change.
+Confirm current exam length, question count, scoring, domain weights, delivery options, and other logistics on [isaca.org](https://www.isaca.org). Details can change. Use the figures published there.
 
-What this plan assumes:
+ISACA describes the credential across these practice areas:
 
-- 90 four-option multiple-choice questions
-- One BEST answer per question
-- Scaled score 200–800
-- Passing score 450
-
-Domain weights:
-
-- Domain 1: AI Enterprise Governance — 36%
-- Domain 2: AI Enterprise Integration and Performance Monitoring — 32%
-- Domain 3: Data and AI Architecture Principles — 32%
+- AI Enterprise Governance
+- Data and AI Architecture Principles
+- AI Enterprise Integration and Performance Monitoring
 
 ## How to use this plan
 
@@ -43,6 +36,14 @@ Domain weights:
 Keep personal notes and session files in `private/` at the root of this repo. That folder is gitignored and should never be pushed.
 
 Read the assigned manual pages before notes, hooks, or questions. Do not quiz yourself on material you have not read yet.
+
+## Working in this Project
+
+Collaborators can ask the Project to:
+
+- Adjust the schedule for their own exam date. Example: a dated copy of [SCHEDULE.md](SCHEDULE.md) under `private/schedules/`, named for the person. No real name is required.
+- Log misses by topic only.
+- Improve the method docs.
 
 ## Files
 
