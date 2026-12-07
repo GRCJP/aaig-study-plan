@@ -30,7 +30,7 @@ No new reading. Each day is mixed practice across all three practice areas.
 
 - Start with topics from your [misses log](MISSES-LOG.md).
 - Work the manual's glossary.
-- Mix questions across all three practice areas.
+- Mix questions across AI Enterprise Governance, Data and AI Architecture Principles, and AI Enterprise Integration and Performance Monitoring.
 - **Dec 25 is off.**
 - The last day before the exam is light: a short mixed set, then stop.
 
