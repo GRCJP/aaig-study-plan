@@ -38,6 +38,9 @@ Domain weights:
 7. Log every miss in [MISSES-LOG.md](MISSES-LOG.md). Those topics come back sooner.
 8. In the last week, follow [FINAL-WEEK.md](FINAL-WEEK.md).
 9. If you miss a day, do not double up. Shift unread pages into the review phase.
+10. Optional: a tutor can build private daily sessions. See [TUTOR-BOT.md](TUTOR-BOT.md).
+
+Keep personal notes and session files in `private/` at the root of this repo. That folder is gitignored and should never be pushed.
 
 Read the assigned manual pages before notes, hooks, or questions. Do not quiz yourself on material you have not read yet.
 
@@ -50,6 +53,8 @@ Read the assigned manual pages before notes, hooks, or questions. Do not quiz yo
 - [PRACTICE-QUESTIONS.md](PRACTICE-QUESTIONS.md) — how to use the official QAE with this plan
 - [MISSES-LOG.md](MISSES-LOG.md) — a blank log for missed topics
 - [FINAL-WEEK.md](FINAL-WEEK.md) — last seven days and an exam-day checklist
+- [TUTOR-BOT.md](TUTOR-BOT.md) — using an AI tutor with your own licensed materials
+- `private/` — your personal notes and sessions (gitignored, never pushed)
 - [LICENSE](LICENSE) — CC BY 4.0, for this repo's original content only
 
 ## License and limits
