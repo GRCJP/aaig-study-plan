@@ -48,7 +48,7 @@ The night before, or the morning of:
 
 During the exam:
 
-- This plan assumes about 90 questions. Confirm the official time limit, then budget your time so you can work through the set once and still return to flagged items.
+- Confirm the official question count and time limit, then budget your time so you can work through the set once and still return to flagged items.
 - If a question is slow, flag it, choose a tentative answer, and come back.
 - Read the stem twice. Mark words such as BEST, FIRST, MOST, NOT, or EXCEPT.
 - Read every option before you choose.

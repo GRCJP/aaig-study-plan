@@ -62,7 +62,7 @@ Work in short, timed blocks rather than one long unstructured sit.
 
 ## BEST, FIRST, and MOST questions
 
-AAIG-style items are four-option multiple choice with one BEST answer. Stems often use words such as BEST, FIRST, or MOST.
+Practice in this plan asks for one best answer. Stems often use words such as BEST, FIRST, or MOST.
 
 Governance mindset:
 
